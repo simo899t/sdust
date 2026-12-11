@@ -12,6 +12,14 @@
 #let biology = "Department of Biology"
 #let fkf     = "Department of Physics, Chemistry and Pharmacy"
 
+// Departments of SDU's Faculty of Engineering
+#let mmmi    = "The Maersk Mc-Kinney Moller Institute"
+#let igt     = "Department of Green Technology"
+#let mci     = "Mads Clausen Institute"
+#let ime     = "Institute of Mechanical and Electrical Engineering"
+#let iti     = "Department of Technology and Innovation"
+
+
 // The SDU logo is a controlled brand asset and is NOT bundled with this
 // package. SDU students: download it from SDUnet and pass it yourself, e.g.
 //   #show: thesis.with(logo: image("sdu-logo.png", width: 12em), ...)
