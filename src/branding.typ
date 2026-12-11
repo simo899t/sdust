@@ -7,17 +7,17 @@
 #let sdu-university = "University of Southern Denmark"
 
 // Departments of SDU's Faculty of Science — pass one as `department:`.
-#let imada    = "Department of Mathematics and Computer Science"
-#let bmb      = "Department of Biochemistry and Molecular Biology"
-#let biology  = "Department of Biology"
-#let fkf      = "Department of Physics, Chemistry and Pharmacy"
+#let imada   = "Department of Mathematics and Computer Science"
+#let bmb     = "Department of Biochemistry and Molecular Biology"
+#let biology = "Department of Biology"
+#let fkf     = "Department of Physics, Chemistry and Pharmacy"
 
 // Departments of SDU's Faculty of Engineering
-#let mmmi     = "The Maersk Mc-Kinney Moller Institute"
-#let igt      = "Department of Green Technology"
-#let mci      = "Mads Clausen Institute"
-#let ime      = "Institute of Mechanical and Electrical Engineering"
-#let iti      = "Department of Technology and Innovation"
+#let mmmi    = "The Maersk Mc-Kinney Moller Institute"
+#let igt     = "Department of Green Technology"
+#let mci     = "Mads Clausen Institute"
+#let ime     = "Institute of Mechanical and Electrical Engineering"
+#let iti     = "Department of Technology and Innovation"
 
 
 // The SDU logo is a controlled brand asset and is NOT bundled with this
